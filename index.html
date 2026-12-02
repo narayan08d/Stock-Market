@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Market Analysis</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>Stock Market Analysis</h1>
+
+    <div class="container">
+
+        <div class="left-section">
+
+            <div class="chart-box">
+
+                <canvas id="stockChart"></canvas>
+
+                <div class="range-buttons">
+                    <button data-range="1mo">1 Month</button>
+                    <button data-range="3mo">3 Month</button>
+                    <button data-range="1y">1 Year</button>
+                    <button data-range="5y">5 Year</button>
+                </div>
+
+                <div id="highLow"></div>
+
+            </div>
+
+            <div id="details" class="company-profile">
+                <h2>About Apple Inc.</h2>
+    <p id="companyDescription">
+        Apple Inc. designs, manufactures, and markets smartphones, personal computers,
+        tablets, wearables, and accessories worldwide. The company offers iPhone, Mac,
+        iPad, Apple Watch, AirPods, Apple TV, HomePod, AppleCare, cloud services,
+        digital content, financial services, and more.
+    </p>
+            </div>
+
+        </div>
+
+        <div class="right-section">
+            <h2>Stocks</h2>
+            <div id="stockList"></div>
+        </div>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
